@@ -93,11 +93,4 @@
   .mq-tagline { color: var(--text-muted); font-size: 13px; margin: 8px 0 0; letter-spacing: 0.2px; }
   .search-row { display: flex; gap: 8px; }
   .input-wrap { position: relative; flex: 1; }
-  .suggestions-dropdown { display: none; position: absolute; top: calc(100% + 4px); left: 0; right: 0; background: var(--bg-elevated); border: 1px solid var(--card-border); border-radius: 8px; overflow: hidden; z-index: 20; box-shadow: 0 8px 20px rgba(0,0,0,0.4); }
-  .suggestion-item { display: flex; flex-direction: column; gap: 2px; padding: 8px 14px; font-size: 14px; cursor: pointer; border-bottom: 1px solid var(--card-border); }
-  .suggestion-item:last-child { border-bottom: none; }
-  .suggestion-item:active { background: var(--gold-dim); }
-  .suggestion-title { font-size: 14px; }
-  .suggestion-genre { font-size: 10px; color: var(--gold); letter-spacing: 0.3px; text-transform: uppercase; }
-  .suggestion-loading { padding: 10px 14px; font-size: 13px; color: var(--text-muted); }
-  .genre-tag { di
+  .suggestions-dropdown { display: none; position: absolute; top: calc(100% + 4px); left: 0; right: 0; background: var(--bg-elevated); border: 1px solid var(--card-border); border-radius: 8px; overflow
