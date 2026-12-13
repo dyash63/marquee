@@ -15,11 +15,24 @@
   <script>
   (async function () {
     var boot = document.getElementById('boot');
+    var n = 34; // original part count – keep existing app logic intact
     try {
-      var res = await fetch('app.html?t=' + Date.now(), { cache: 'no-store' });
-      if (!res.ok) throw new Error('app.html HTTP ' + res.status);
-      var html = await res.text();
+      var parts = await Promise.all(
+        Array.from({ length: n }, function (_, i) {
+          var name = 'part' + String(i).padStart(2, '0') + '.txt';
+          return fetch(name + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) {
+            if (!r.ok) throw new Error(name + ' HTTP ' + r.status);
+            return r.text();
+          });
+        })
+      );
+      var html = parts.join('');
       if (html.indexOf('marquee-app') === -1) throw new Error('Bad reconstruct');
+
+      // Inject redesign stylesheet before </head>
+      var link = '<link rel="stylesheet" href="redesign.css?t=' + Date.now() + '" />';
+      html = html.replace('</head>', link + '\n</head>');
+
       document.open();
       document.write(html);
       document.close();

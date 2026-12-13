@@ -1,0 +1,113 @@
+/* Marquee iPhone-first redesign overrides
+   Applied on top of the existing app for progressive enhancement */
+
+:root {
+  --bg: #101114 !important;
+  --bg-elevated: #1B1D22 !important;
+  --card-border: rgba(255,255,255,0.08) !important;
+  --text: #F2EFE9 !important;
+  --text-muted: #9A9690 !important;
+  --gold: #C47A68 !important;
+  --gold-dim: rgba(196, 122, 104, 0.14) !important;
+  --stream: #C47A68 !important;
+  --accent: #C47A68;
+  --accent-soft: rgba(196, 122, 104, 0.14);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+html, body, #marquee-app {
+  background: #101114 !important;
+}
+
+.bulbs {
+  display: none !important;
+}
+
+.mq-logo {
+  color: #F2EFE9 !important;
+  font-size: 36px !important;
+  letter-spacing: 5px !important;
+}
+
+.mq-header {
+  margin-bottom: 20px !important;
+}
+
+.find-btn,
+.btn.filled,
+.filter-btn.active {
+  background: #C47A68 !important;
+  border-color: #C47A68 !important;
+  color: #1A1210 !important;
+}
+
+.tab-btn.active {
+  color: #C47A68 !important;
+  border-bottom-color: #C47A68 !important;
+}
+
+.ticket {
+  border: 1px solid rgba(255,255,255,0.08) !important;
+  background: #1B1D22 !important;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.28) !important;
+  border-radius: 16px !important;
+}
+
+.ticket.has-update {
+  border-color: #C47A68 !important;
+  box-shadow: 0 0 0 1px rgba(196,122,104,0.2), 0 4px 16px rgba(0,0,0,0.28) !important;
+}
+
+.result-card {
+  border: 1px solid rgba(255,255,255,0.08) !important;
+  background: #1B1D22 !important;
+}
+
+.icon-btn:hover,
+.icon-btn:active,
+.icon-btn.primary {
+  border-color: #C47A68 !important;
+  color: #C47A68 !important;
+}
+
+#movie-input:focus,
+#list-search:focus,
+select:focus {
+  outline-color: #C47A68 !important;
+  border-color: #C47A68 !important;
+}
+
+.series-tag {
+  background: #C47A68 !important;
+  color: #1A1210 !important;
+}
+
+.notif-count {
+  background: #C47A68 !important;
+}
+
+#auth-overlay {
+  background: #101114 !important;
+}
+
+.welcome-card .mq-logo {
+  color: #F2EFE9 !important;
+}
+
+/* Safe area + reduced motion */
+@supports (padding: max(0px)) {
+  #marquee-app {
+    padding-top: max(20px, env(safe-area-inset-top)) !important;
+    padding-bottom: max(32px, env(safe-area-inset-bottom)) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bulbs span,
+  .spinner,
+  #auth-overlay::before {
+    animation: none !important;
+  }
+}
