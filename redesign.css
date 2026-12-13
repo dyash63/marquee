@@ -11,12 +11,12 @@
   --text: #F2EFE9 !important;
   --text-muted: #9A9690 !important;
   --text-secondary: #C8C4BC !important;
-  --gold: #C47A68 !important;
-  --gold-dim: rgba(196, 122, 104, 0.14) !important;
-  --stream: #C47A68 !important;
-  --accent: #C47A68;
-  --accent-soft: rgba(196, 122, 104, 0.14);
-  --accent-strong: #D48B78;
+  --gold: #C4A574 !important;
+  --gold-dim: rgba(196, 165, 116, 0.16) !important;
+  --stream: #C4A574 !important;
+  --accent: #C4A574;
+  --accent-soft: rgba(196, 165, 116, 0.16);
+  --accent-strong: #D4B48A;
   --danger: #C1443D;
   --radius-sm: 8px;
   --radius-md: 12px;
@@ -123,12 +123,12 @@ select:focus,
 .region-custom:focus,
 #api-key-input:focus {
   outline: none !important;
-  border-color: #C47A68 !important;
-  box-shadow: 0 0 0 3px rgba(196, 122, 104, 0.18) !important;
+  border-color: #C4A574 !important;
+  box-shadow: 0 0 0 3px rgba(196, 165, 116, 0.18) !important;
 }
 
 .find-btn {
-  background: #C47A68 !important;
+  background: #C4A574 !important;
   border: none !important;
   border-radius: 12px !important;
   color: #1A1210 !important;
@@ -156,8 +156,8 @@ select:focus,
 }
 
 .tab-btn.active {
-  color: #C47A68 !important;
-  border-bottom-color: #C47A68 !important;
+  color: #C4A574 !important;
+  border-bottom-color: #C4A574 !important;
   font-weight: 600 !important;
 }
 
@@ -173,8 +173,8 @@ select:focus,
 }
 
 .filter-btn.active {
-  background: #C47A68 !important;
-  border-color: #C47A68 !important;
+  background: #C4A574 !important;
+  border-color: #C4A574 !important;
   color: #1A1210 !important;
 }
 
@@ -188,8 +188,8 @@ select:focus,
 }
 
 .ticket.has-update {
-  border-color: #C47A68 !important;
-  box-shadow: 0 0 0 1px rgba(196, 122, 104, 0.22), 0 4px 16px rgba(0, 0, 0, 0.28) !important;
+  border-color: #C4A574 !important;
+  box-shadow: 0 0 0 1px rgba(196, 165, 116, 0.22), 0 4px 16px rgba(0, 0, 0, 0.28) !important;
 }
 
 .ticket .t-title {
@@ -221,8 +221,8 @@ select:focus,
 }
 
 .btn.filled {
-  background: #C47A68 !important;
-  border-color: #C47A68 !important;
+  background: #C4A574 !important;
+  border-color: #C4A574 !important;
   color: #1A1210 !important;
 }
 
@@ -241,35 +241,35 @@ select:focus,
 
 .icon-btn:hover,
 .icon-btn:active {
-  border-color: #C47A68 !important;
+  border-color: #C4A574 !important;
   color: #F2EFE9 !important;
-  background: rgba(196, 122, 104, 0.12) !important;
+  background: rgba(196, 165, 116, 0.14) !important;
 }
 
 .icon-btn.primary {
-  color: #C47A68 !important;
-  border-color: #C47A68 !important;
+  color: #C4A574 !important;
+  border-color: #C4A574 !important;
 }
 
 /* ---- Tags & pills ---- */
 .series-tag {
-  background: #C47A68 !important;
+  background: #C4A574 !important;
   color: #1A1210 !important;
 }
 
 .genre-tag {
-  color: #C47A68 !important;
-  background: rgba(196, 122, 104, 0.12) !important;
-  border: 1px solid rgba(196, 122, 104, 0.2) !important;
+  color: #C4A574 !important;
+  background: rgba(196, 165, 116, 0.14) !important;
+  border: 1px solid rgba(196, 165, 116, 0.25) !important;
 }
 
 .pill.stream {
-  border-color: #C47A68 !important;
+  border-color: #C4A574 !important;
 }
 
 /* ---- Notifications ---- */
 .notif-count {
-  background: #C47A68 !important;
+  background: #C4A574 !important;
   color: #1A1210 !important;
 }
 
@@ -282,11 +282,11 @@ select:focus,
 
 .notif-item:hover,
 .notif-item:active {
-  background: rgba(196, 122, 104, 0.1) !important;
+  background: rgba(196, 165, 116, 0.12) !important;
 }
 
 .notif-clear-all {
-  color: #C47A68 !important;
+  color: #C4A574 !important;
 }
 
 /* ---- User bar ---- */
@@ -327,7 +327,7 @@ select:focus,
 
 .spinner {
   border-color: rgba(255, 255, 255, 0.1) !important;
-  border-top-color: #C47A68 !important;
+  border-top-color: #C4A574 !important;
 }
 
 /* ---- Modal / details ---- */
@@ -365,11 +365,11 @@ select:focus,
 }
 
 .settings-toggle {
-  color: #C47A68 !important;
+  color: #C4A574 !important;
 }
 
 .api-key-hint a {
-  color: #C47A68 !important;
+  color: #C4A574 !important;
 }
 
 /* ---- Footer ---- */
@@ -386,14 +386,14 @@ select:focus,
 }
 
 .choice-item:active {
-  background: rgba(196, 122, 104, 0.12) !important;
-  border-color: #C47A68 !important;
+  background: rgba(196, 165, 116, 0.14) !important;
+  border-color: #C4A574 !important;
 }
 
 /* ---- Update banner ---- */
 .update-banner {
-  background: rgba(196, 122, 104, 0.12) !important;
-  border: 1px solid rgba(196, 122, 104, 0.35) !important;
+  background: rgba(196, 165, 116, 0.14) !important;
+  border: 1px solid rgba(196, 165, 116, 0.35) !important;
   border-radius: 10px !important;
 }
 
