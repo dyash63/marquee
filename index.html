@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#12162A" />
+  <meta name="theme-color" content="#101114" />
   <title>Marquee</title>
-  <style>html,body{margin:0;background:#12162A;min-height:100%}#boot{color:#9AA0BE;font-family:Inter,system-ui,sans-serif;padding:2rem;text-align:center}</style>
+  <style>html,body{margin:0;background:#101114;min-height:100%}#boot{color:#9AA0BE;font-family:Inter,system-ui,sans-serif;padding:2rem;text-align:center}</style>
 </head>
 <body>
   <p id="boot">Loading Marquee…</p>
   <script>
   (async function () {
     var boot = document.getElementById('boot');
-    var n = 34;
+    var n = 37;
     try {
       var parts = await Promise.all(
         Array.from({ length: n }, function (_, i) {
