@@ -3,19 +3,14 @@
 // APIs, Firebase Auth/Firestore, Google Fonts — is left alone and goes straight
 // to the network, so search/auth/data always stay live and fresh.
 //
-// index.html is served NETWORK-FIRST: the app's code changes fairly often during
-// development, and a cache-first HTML shell can silently keep serving an old
-// version of the app after you deploy a fix. Only if the
-// network is unreachable (offline) does it fall back to the last cached copy.
-//
-// icons/manifest.json rarely change, so those stay cache-first for speed.
+// index.html + redesign.css are NETWORK-FIRST so UI changes deploy immediately.
 //
 // NOTE: bump CACHE_NAME any time you want to force every
 // already-installed copy of this service worker to drop its old cache —
 // the browser only re-installs a service worker when sw.js's own bytes change.
-const CACHE_NAME = 'marquee-static-v5';
+const CACHE_NAME = 'marquee-static-v7';
 
-const NETWORK_FIRST_URLS = ['./', './index.html', './app.js'];
+const NETWORK_FIRST_URLS = ['./', './index.html', './app.js', './redesign.css'];
 const CACHE_FIRST_URLS = [
   './manifest.json',
   './icons/icon-180.png',
@@ -57,7 +52,8 @@ self.addEventListener('fetch', (event) => {
 
   const isPart = /\/part\d{2}\.txt$/.test(url.pathname);
   const isNetworkFirst = NETWORK_FIRST_URLS.some((p) => url.pathname === resolvedPath(p))
-    || url.pathname.endsWith('/index.html') || url.pathname.endsWith('/app.js') || isPart;
+    || url.pathname.endsWith('/index.html') || url.pathname.endsWith('/app.js')
+    || url.pathname.endsWith('/redesign.css') || isPart;
   const isCacheFirst = CACHE_FIRST_URLS.some((p) => url.pathname === resolvedPath(p));
 
   if (isNetworkFirst) {
