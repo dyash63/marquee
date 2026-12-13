@@ -13,7 +13,7 @@
 // NOTE: bump CACHE_NAME any time you want to force every
 // already-installed copy of this service worker to drop its old cache —
 // the browser only re-installs a service worker when sw.js's own bytes change.
-const CACHE_NAME = 'marquee-static-v5';
+const CACHE_NAME = 'marquee-static-v6';
 
 const NETWORK_FIRST_URLS = ['./', './index.html', './app.js'];
 const CACHE_FIRST_URLS = [
