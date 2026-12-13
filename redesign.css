@@ -1,0 +1,431 @@
+/* =========================================================
+   Marquee — iPhone-first redesign overrides
+   Progressive enhancement over the existing app
+   ========================================================= */
+
+:root {
+  --bg: #101114 !important;
+  --bg-elevated: #1B1D22 !important;
+  --bg-elevated-2: #24262C !important;
+  --card-border: rgba(255, 255, 255, 0.08) !important;
+  --text: #F2EFE9 !important;
+  --text-muted: #9A9690 !important;
+  --text-secondary: #C8C4BC !important;
+  --gold: #C47A68 !important;
+  --gold-dim: rgba(196, 122, 104, 0.14) !important;
+  --stream: #C47A68 !important;
+  --accent: #C47A68;
+  --accent-soft: rgba(196, 122, 104, 0.14);
+  --accent-strong: #D48B78;
+  --danger: #C1443D;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+  --shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.28);
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.38);
+}
+
+/* ---- Surfaces ---- */
+html, body, #marquee-app, #auth-boot {
+  background: #101114 !important;
+  color: var(--text) !important;
+}
+
+#marquee-app {
+  background: #101114 !important;
+}
+
+/* ---- Hide decorative cinema bulbs ---- */
+.bulbs {
+  display: none !important;
+}
+
+/* ---- Brand header ---- */
+.mq-header {
+  margin-bottom: 20px !important;
+  padding-top: 4px !important;
+}
+
+.mq-logo {
+  color: #F2EFE9 !important;
+  font-size: 34px !important;
+  letter-spacing: 5px !important;
+  font-weight: 400 !important;
+}
+
+.mq-tagline {
+  color: #9A9690 !important;
+  font-size: 13px !important;
+  margin-top: 8px !important;
+  letter-spacing: 0.2px !important;
+}
+
+/* ---- Auth / Welcome ---- */
+#auth-overlay {
+  background: #101114 !important;
+}
+
+#auth-overlay::before {
+  display: none !important;
+}
+
+.welcome-card {
+  background: #1B1D22 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45) !important;
+  padding: 32px 24px !important;
+}
+
+.welcome-card .mq-logo {
+  color: #F2EFE9 !important;
+  font-size: 36px !important;
+  letter-spacing: 6px !important;
+}
+
+.welcome-card .vistora-line,
+.welcome-card .supporting,
+.welcome-card .purpose {
+  color: #9A9690 !important;
+}
+
+.google-btn {
+  background: #F2EFE9 !important;
+  color: #1A1210 !important;
+  border: none !important;
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  min-height: 48px !important;
+  box-shadow: none !important;
+}
+
+.google-btn:active {
+  transform: scale(0.98);
+}
+
+/* ---- Search ---- */
+#movie-input,
+#list-search,
+#region-select,
+.region-custom,
+#api-key-input,
+#omdb-key-input {
+  background: #1B1D22 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 12px !important;
+  color: #F2EFE9 !important;
+}
+
+#movie-input:focus,
+#list-search:focus,
+select:focus,
+.region-custom:focus,
+#api-key-input:focus {
+  outline: none !important;
+  border-color: #C47A68 !important;
+  box-shadow: 0 0 0 3px rgba(196, 122, 104, 0.18) !important;
+}
+
+.find-btn {
+  background: #C47A68 !important;
+  border: none !important;
+  border-radius: 12px !important;
+  color: #1A1210 !important;
+  font-weight: 600 !important;
+  min-height: 46px !important;
+  transition: transform 0.12s ease, opacity 0.12s ease !important;
+}
+
+.find-btn:active {
+  transform: scale(0.97);
+}
+
+/* ---- Tabs ---- */
+.tabs {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  margin-top: 20px !important;
+}
+
+.tab-btn {
+  color: #9A9690 !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  padding: 14px 4px !important;
+  transition: color 0.15s ease !important;
+}
+
+.tab-btn.active {
+  color: #C47A68 !important;
+  border-bottom-color: #C47A68 !important;
+  font-weight: 600 !important;
+}
+
+/* ---- Media filters ---- */
+.filter-btn {
+  background: transparent !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: #9A9690 !important;
+  border-radius: 999px !important;
+  padding: 7px 14px !important;
+  font-size: 12px !important;
+  transition: all 0.15s ease !important;
+}
+
+.filter-btn.active {
+  background: #C47A68 !important;
+  border-color: #C47A68 !important;
+  color: #1A1210 !important;
+}
+
+/* ---- Ticket / list cards ---- */
+.ticket {
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  background: #1B1D22 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.28) !important;
+  overflow: hidden !important;
+}
+
+.ticket.has-update {
+  border-color: #C47A68 !important;
+  box-shadow: 0 0 0 1px rgba(196, 122, 104, 0.22), 0 4px 16px rgba(0, 0, 0, 0.28) !important;
+}
+
+.ticket .t-title {
+  color: #F2EFE9 !important;
+}
+
+.ticket .t-poster {
+  border-radius: 10px !important;
+}
+
+/* ---- Result card ---- */
+.result-card {
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  background: #1B1D22 !important;
+  border-radius: 14px !important;
+}
+
+.result-title {
+  color: #F2EFE9 !important;
+}
+
+/* ---- Buttons ---- */
+.btn {
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 10px !important;
+  color: #F2EFE9 !important;
+  background: transparent !important;
+  transition: border-color 0.15s ease, background 0.15s ease !important;
+}
+
+.btn.filled {
+  background: #C47A68 !important;
+  border-color: #C47A68 !important;
+  color: #1A1210 !important;
+}
+
+.btn.filled:active {
+  transform: scale(0.97);
+}
+
+.icon-btn {
+  background: rgba(255, 255, 255, 0.03) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 10px !important;
+  color: #9A9690 !important;
+  min-height: 36px !important;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease !important;
+}
+
+.icon-btn:hover,
+.icon-btn:active {
+  border-color: #C47A68 !important;
+  color: #F2EFE9 !important;
+  background: rgba(196, 122, 104, 0.12) !important;
+}
+
+.icon-btn.primary {
+  color: #C47A68 !important;
+  border-color: #C47A68 !important;
+}
+
+/* ---- Tags & pills ---- */
+.series-tag {
+  background: #C47A68 !important;
+  color: #1A1210 !important;
+}
+
+.genre-tag {
+  color: #C47A68 !important;
+  background: rgba(196, 122, 104, 0.12) !important;
+  border: 1px solid rgba(196, 122, 104, 0.2) !important;
+}
+
+.pill.stream {
+  border-color: #C47A68 !important;
+}
+
+/* ---- Notifications ---- */
+.notif-count {
+  background: #C47A68 !important;
+  color: #1A1210 !important;
+}
+
+.notif-dropdown {
+  background: #1B1D22 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45) !important;
+}
+
+.notif-item:hover,
+.notif-item:active {
+  background: rgba(196, 122, 104, 0.1) !important;
+}
+
+.notif-clear-all {
+  color: #C47A68 !important;
+}
+
+/* ---- User bar ---- */
+.logout-btn {
+  color: #9A9690 !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  border-radius: 10px !important;
+}
+
+/* ---- Suggest panel ---- */
+.suggest-panel {
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  background: #1B1D22 !important;
+  border-radius: 16px !important;
+}
+
+.suggest-title {
+  color: #F2EFE9 !important;
+}
+
+.suggest-card {
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+  background: rgba(16, 17, 20, 0.6) !important;
+  border-radius: 12px !important;
+}
+
+/* ---- Empty & status ---- */
+.empty-state {
+  color: #9A9690 !important;
+  padding: 56px 24px !important;
+  font-size: 14px !important;
+  line-height: 1.7 !important;
+}
+
+.status-line {
+  color: #9A9690 !important;
+}
+
+.spinner {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  border-top-color: #C47A68 !important;
+}
+
+/* ---- Modal / details ---- */
+.modal-backdrop {
+  background: rgba(10, 11, 14, 0.72) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
+
+.modal {
+  background: #1B1D22 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 20px 20px 0 0 !important;
+  box-shadow: 0 -8px 40px rgba(0, 0, 0, 0.5) !important;
+}
+
+.modal-title {
+  color: #F2EFE9 !important;
+}
+
+.modal-close {
+  color: #9A9690 !important;
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-radius: 50% !important;
+  width: 32px !important;
+  height: 32px !important;
+}
+
+/* ---- Settings panels ---- */
+.api-key-panel,
+.banner {
+  background: #1B1D22 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 12px !important;
+}
+
+.settings-toggle {
+  color: #C47A68 !important;
+}
+
+.api-key-hint a {
+  color: #C47A68 !important;
+}
+
+/* ---- Footer ---- */
+.footer-credit {
+  color: #6F6C66 !important;
+  margin-top: 36px !important;
+}
+
+/* ---- Choice list ---- */
+.choice-item {
+  background: #1B1D22 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 12px !important;
+}
+
+.choice-item:active {
+  background: rgba(196, 122, 104, 0.12) !important;
+  border-color: #C47A68 !important;
+}
+
+/* ---- Update banner ---- */
+.update-banner {
+  background: rgba(196, 122, 104, 0.12) !important;
+  border: 1px solid rgba(196, 122, 104, 0.35) !important;
+  border-radius: 10px !important;
+}
+
+/* ---- Safe area (iPhone) ---- */
+@supports (padding: max(0px)) {
+  #marquee-app {
+    padding-top: max(20px, env(safe-area-inset-top)) !important;
+    padding-bottom: max(36px, env(safe-area-inset-bottom)) !important;
+    padding-left: max(14px, env(safe-area-inset-left)) !important;
+    padding-right: max(14px, env(safe-area-inset-right)) !important;
+  }
+}
+
+/* ---- Reduced motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  .bulbs span,
+  .spinner,
+  #auth-overlay::before,
+  .find-btn,
+  .btn,
+  .icon-btn,
+  .filter-btn,
+  .tab-btn {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ---- Touch feedback ---- */
+.find-btn:active,
+.btn.filled:active,
+.filter-btn.active:active,
+.google-btn:active {
+  transform: scale(0.97);
+}
