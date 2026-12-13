@@ -10,7 +10,7 @@
   <link rel="manifest" href="manifest.json" />
 
   <!-- PWA: theme color (browser chrome / status bar) -->
-  <meta name="theme-color" content="#12162A" />
+  <meta name="theme-color" content="#101114" />
 
   <!-- iOS / Safari standalone app support -->
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -29,10 +29,40 @@
   <style>
   @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap');
   :root {
-    --bg: #0a0c12; --bg-elevated: #141822; --card-border: rgba(232,185,77,0.18);
-    --gold: #e8b94d; --gold-dim: rgba(232, 185, 77, 0.12); --red-stamp: #c1443d;
-    --text: #f5f0e6; --text-muted: #a8a090;
-    --stream: #e8b94d; --rent: #8eb4c8; --buy: #b8b0c8; --free: #7fb89a;
+    /* Core surfaces */
+    --bg: #101114;
+    --bg-elevated: #1B1D22;
+    --bg-elevated-2: #24262C;
+    --card-border: rgba(255,255,255,0.08);
+
+    /* Text */
+    --text: #F2EFE9;
+    --text-muted: #9A9690;
+    --text-secondary: #C8C4BC;
+
+    /* Accent (warm terracotta – not gold) */
+    --accent: #C47A68;
+    --accent-soft: rgba(196, 122, 104, 0.14);
+    --accent-strong: #D48B78;
+
+    /* Legacy aliases so existing rules keep working while we refine */
+    --gold: var(--accent);
+    --gold-dim: var(--accent-soft);
+    --red-stamp: #C1443D;
+
+    /* Status / platform */
+    --stream: #C47A68;
+    --rent: #8eb4c8;
+    --buy: #b8b0c8;
+    --free: #7fb89a;
+
+    /* Radii & elevation */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-full: 999px;
+    --shadow-soft: 0 4px 16px rgba(0,0,0,0.28);
+    --shadow: 0 10px 28px rgba(0,0,0,0.38);
   }
   * { box-sizing: border-box; }
   html, body {
@@ -42,7 +72,7 @@
     min-height: 100%;
   }
   #marquee-app {
-    background: radial-gradient(ellipse at 50% 0%, rgba(232,185,77,0.06) 0%, transparent 40%), var(--bg);
+    background: var(--bg);
     color: var(--text);
     font-family: 'Inter', sans-serif;
     min-height: 100vh;
@@ -52,15 +82,15 @@
     justify-content: center;
   }
   #marquee-app .wrap { width: 100%; max-width: 440px; position: relative; }
-  .mq-header { text-align: center; margin-bottom: 24px; }
-  .bulbs { display: flex; justify-content: center; gap: 7px; margin-bottom: 10px; }
+  .mq-header { text-align: center; margin-bottom: 20px; padding-top: 4px; }
+  .bulbs { display: none !important; }
   .bulbs span { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); opacity: 0.35; animation: twinkle 2.6s ease-in-out infinite; }
   .bulbs span:nth-child(odd) { animation-delay: 0.3s; }
   .bulbs span:nth-child(3n) { animation-delay: 0.9s; }
   .bulbs span:nth-child(4n) { animation-delay: 1.4s; }
   @keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
-  .mq-logo { font-family: 'Bebas Neue', sans-serif; font-size: 40px; letter-spacing: 6px; color: var(--gold); line-height: 1; margin: 0; }
-  .mq-tagline { color: var(--text-muted); font-size: 13px; margin: 6px 0 0; }
+  .mq-logo { font-family: 'Bebas Neue', sans-serif; font-size: 36px; letter-spacing: 5px; color: var(--text); line-height: 1; margin: 0; }
+  .mq-tagline { color: var(--text-muted); font-size: 13px; margin: 8px 0 0; letter-spacing: 0.2px; }
   .search-row { display: flex; gap: 8px; }
   .input-wrap { position: relative; flex: 1; }
   .suggestions-dropdown { display: none; position: absolute; top: calc(100% + 4px); left: 0; right: 0; background: var(--bg-elevated); border: 1px solid var(--card-border); border-radius: 8px; overflow: hidden; z-index: 20; box-shadow: 0 8px 20px rgba(0,0,0,0.4); }
