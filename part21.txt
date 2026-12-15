@@ -113,7 +113,7 @@ te.movies.filter(m => m.status === 'watched').length + ')';
         : '<div class="t-platforms"><span style="color:var(--text-muted); font-size:11px;">No availability found</span></div>';
       const favIcon = m.favourite ? '★' : '☆';
       const favClass = m.favourite ? ' primary' : '';
-      const statusLabel = m.status === 'watched' ? 'Watched' : 'To watch';
+      const statusLabel = m.status === 'towatch' ? 'Mark watched' : 'To watch';
       const comingSoon = (typeof releaseInfoHtml === 'function') ? releaseInfoHtml(m) : '';
       const actions = '<button class="icon-btn' + favClass + '" data-action="favourite" data-id="' + m.id + '" title="Toggle favourite">' + favIcon + '</button>'
         + '<button class="icon-btn" data-action="' + (m.status === 'towatch' ? 'watched' : 'towatch') + '" data-id="' + m.id + '">' + statusLabel + '</button>'
