@@ -52,6 +52,11 @@ html, body, #marquee-app, #auth-boot {
   font-size: 34px !important;
   letter-spacing: 5px !important;
   font-weight: 400 !important;
+  text-shadow: none !important;
+  filter: none !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
 }
 
 .mq-tagline {
@@ -82,6 +87,11 @@ html, body, #marquee-app, #auth-boot {
   color: #F2EFE9 !important;
   font-size: 36px !important;
   letter-spacing: 6px !important;
+  text-shadow: none !important;
+  filter: none !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
 }
 
 .welcome-card .vistora-line,
