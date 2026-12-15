@@ -44,19 +44,20 @@ html, body, #marquee-app, #auth-boot {
 /* ---- Brand header ---- */
 .mq-header {
   margin-bottom: 20px !important;
-  padding-top: 4px !important;
+  padding-top: 12px !important;
 }
 
 .mq-logo {
-  color: #F2EFE9 !important;
-  font-size: 34px !important;
-  letter-spacing: 5px !important;
+  color: #F5F2EC !important;
+  font-size: 32px !important;
+  letter-spacing: 4px !important;
   font-weight: 400 !important;
   text-shadow: none !important;
   filter: none !important;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: geometricPrecision;
+  transform: translateZ(0); /* promote to own layer — sharper on iOS */
 }
 
 .mq-tagline {
@@ -410,7 +411,7 @@ select:focus,
 /* ---- Safe area (iPhone) ---- */
 @supports (padding: max(0px)) {
   #marquee-app {
-    padding-top: max(20px, env(safe-area-inset-top)) !important;
+    padding-top: max(28px, calc(env(safe-area-inset-top) + 8px)) !important;
     padding-bottom: max(36px, env(safe-area-inset-bottom)) !important;
     padding-left: max(14px, env(safe-area-inset-left)) !important;
     padding-right: max(14px, env(safe-area-inset-right)) !important;
