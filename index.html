@@ -12,12 +12,20 @@
 </head>
 <body>
   <p id="boot">Loading Marquee…</p>
-  <script src="episode-patch.js"></script>
   <script>
   (async function () {
     var boot = document.getElementById('boot');
     var n = 34;
     try {
+      // Load episode patch first (per-episode watched tracking)
+      await new Promise(function (resolve) {
+        var s = document.createElement('script');
+        s.src = 'episode-patch.js?t=' + Date.now();
+        s.onload = function () { resolve(); };
+        s.onerror = function () { resolve(); };
+        document.head.appendChild(s);
+      });
+
       var parts = await Promise.all(
         Array.from({ length: n }, function (_, i) {
           var name = 'part' + String(i).padStart(2, '0') + '.txt';
@@ -30,7 +38,9 @@
       var html = parts.join('');
       if (html.indexOf('marquee-app') === -1) throw new Error('Bad reconstruct');
 
-      if (window.MarqueeEpisodePatch) html = window.MarqueeEpisodePatch(html);
+      if (typeof window.MarqueeEpisodePatch === 'function') {
+        html = window.MarqueeEpisodePatch(html);
+      }
 
       var link = '<link rel="stylesheet" href="redesign.css?t=' + Date.now() + '" />';
       html = html.replace('</head>', link + '\n</head>');
