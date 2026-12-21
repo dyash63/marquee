@@ -12,10 +12,11 @@
 </head>
 <body>
   <p id="boot">Loading Marquee…</p>
+  <script src="episode-patch.js"></script>
   <script>
   (async function () {
     var boot = document.getElementById('boot');
-    var n = 34; // original part count – keep existing app logic intact
+    var n = 34;
     try {
       var parts = await Promise.all(
         Array.from({ length: n }, function (_, i) {
@@ -29,7 +30,8 @@
       var html = parts.join('');
       if (html.indexOf('marquee-app') === -1) throw new Error('Bad reconstruct');
 
-      // Inject redesign stylesheet before </head>
+      if (window.MarqueeEpisodePatch) html = window.MarqueeEpisodePatch(html);
+
       var link = '<link rel="stylesheet" href="redesign.css?t=' + Date.now() + '" />';
       html = html.replace('</head>', link + '\n</head>');
 
