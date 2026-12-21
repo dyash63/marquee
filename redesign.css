@@ -11,12 +11,12 @@
   --text: #F2EFE9 !important;
   --text-muted: #9A9690 !important;
   --text-secondary: #C8C4BC !important;
-  --gold: #C4A574 !important;
-  --gold-dim: rgba(196, 165, 116, 0.16) !important;
-  --stream: #C4A574 !important;
-  --accent: #C4A574;
-  --accent-soft: rgba(196, 165, 116, 0.16);
-  --accent-strong: #D4B48A;
+  --gold: #E8B94D !important;
+  --gold-dim: rgba(232, 185, 77, 0.18) !important;
+  --stream: #E8B94D !important;
+  --accent: #E8B94D;
+  --accent-soft: rgba(232, 185, 77, 0.18);
+  --accent-strong: #F0C65C;
   --danger: #C1443D;
   --radius-sm: 8px;
   --radius-md: 12px;
@@ -26,22 +26,15 @@
   --shadow: 0 10px 28px rgba(0, 0, 0, 0.38);
 }
 
-/* ---- Surfaces ---- */
 html, body, #marquee-app, #auth-boot {
   background: #101114 !important;
   color: var(--text) !important;
 }
 
-#marquee-app {
-  background: #101114 !important;
-}
+#marquee-app { background: #101114 !important; }
 
-/* ---- Hide decorative cinema bulbs ---- */
-.bulbs {
-  display: none !important;
-}
+.bulbs { display: none !important; }
 
-/* ---- Brand header ---- */
 .mq-header {
   margin-bottom: 20px !important;
   padding-top: 12px !important;
@@ -57,7 +50,7 @@ html, body, #marquee-app, #auth-boot {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: geometricPrecision;
-  transform: translateZ(0); /* promote to own layer — sharper on iOS */
+  transform: translateZ(0);
 }
 
 .mq-tagline {
@@ -67,14 +60,8 @@ html, body, #marquee-app, #auth-boot {
   letter-spacing: 0.2px !important;
 }
 
-/* ---- Auth / Welcome ---- */
-#auth-overlay {
-  background: #101114 !important;
-}
-
-#auth-overlay::before {
-  display: none !important;
-}
+#auth-overlay { background: #101114 !important; }
+#auth-overlay::before { display: none !important; }
 
 .welcome-card {
   background: #1B1D22 !important;
@@ -97,9 +84,7 @@ html, body, #marquee-app, #auth-boot {
 
 .welcome-card .vistora-line,
 .welcome-card .supporting,
-.welcome-card .purpose {
-  color: #9A9690 !important;
-}
+.welcome-card .purpose { color: #9A9690 !important; }
 
 .google-btn {
   background: #F2EFE9 !important;
@@ -110,36 +95,23 @@ html, body, #marquee-app, #auth-boot {
   min-height: 48px !important;
   box-shadow: none !important;
 }
+.google-btn:active { transform: scale(0.98); }
 
-.google-btn:active {
-  transform: scale(0.98);
-}
-
-/* ---- Search ---- */
-#movie-input,
-#list-search,
-#region-select,
-.region-custom,
-#api-key-input,
-#omdb-key-input {
+#movie-input, #list-search, #region-select, .region-custom, #api-key-input, #omdb-key-input {
   background: #1B1D22 !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
   border-radius: 12px !important;
   color: #F2EFE9 !important;
 }
 
-#movie-input:focus,
-#list-search:focus,
-select:focus,
-.region-custom:focus,
-#api-key-input:focus {
+#movie-input:focus, #list-search:focus, select:focus, .region-custom:focus, #api-key-input:focus {
   outline: none !important;
-  border-color: #C4A574 !important;
-  box-shadow: 0 0 0 3px rgba(196, 165, 116, 0.18) !important;
+  border-color: #E8B94D !important;
+  box-shadow: 0 0 0 3px rgba(232, 185, 77, 0.20) !important;
 }
 
 .find-btn {
-  background: #C4A574 !important;
+  background: #E8B94D !important;
   border: none !important;
   border-radius: 12px !important;
   color: #1A1210 !important;
@@ -147,17 +119,12 @@ select:focus,
   min-height: 46px !important;
   transition: transform 0.12s ease, opacity 0.12s ease !important;
 }
+.find-btn:active { transform: scale(0.97); }
 
-.find-btn:active {
-  transform: scale(0.97);
-}
-
-/* ---- Tabs ---- */
 .tabs {
   border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
   margin-top: 20px !important;
 }
-
 .tab-btn {
   color: #9A9690 !important;
   font-size: 13px !important;
@@ -165,14 +132,12 @@ select:focus,
   padding: 14px 4px !important;
   transition: color 0.15s ease !important;
 }
-
 .tab-btn.active {
-  color: #C4A574 !important;
-  border-bottom-color: #C4A574 !important;
+  color: #E8B94D !important;
+  border-bottom-color: #E8B94D !important;
   font-weight: 600 !important;
 }
 
-/* ---- Media filters ---- */
 .filter-btn {
   background: transparent !important;
   border: 1px solid rgba(255, 255, 255, 0.1) !important;
@@ -182,14 +147,12 @@ select:focus,
   font-size: 12px !important;
   transition: all 0.15s ease !important;
 }
-
 .filter-btn.active {
-  background: #C4A574 !important;
-  border-color: #C4A574 !important;
+  background: #E8B94D !important;
+  border-color: #E8B94D !important;
   color: #1A1210 !important;
 }
 
-/* ---- Ticket / list cards ---- */
 .ticket {
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
   background: #1B1D22 !important;
@@ -197,49 +160,32 @@ select:focus,
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.28) !important;
   overflow: hidden !important;
 }
-
 .ticket.has-update {
-  border-color: #C4A574 !important;
-  box-shadow: 0 0 0 1px rgba(196, 165, 116, 0.22), 0 4px 16px rgba(0, 0, 0, 0.28) !important;
+  border-color: #E8B94D !important;
+  box-shadow: 0 0 0 1px rgba(232, 185, 77, 0.25), 0 4px 16px rgba(0, 0, 0, 0.28) !important;
 }
+.ticket .t-title { color: #F2EFE9 !important; }
+.ticket .t-poster { border-radius: 10px !important; }
 
-.ticket .t-title {
-  color: #F2EFE9 !important;
-}
-
-.ticket .t-poster {
-  border-radius: 10px !important;
-}
-
-/* ---- Result card ---- */
 .result-card {
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
   background: #1B1D22 !important;
   border-radius: 14px !important;
 }
+.result-title { color: #F2EFE9 !important; }
 
-.result-title {
-  color: #F2EFE9 !important;
-}
-
-/* ---- Buttons ---- */
 .btn {
   border: 1px solid rgba(255, 255, 255, 0.1) !important;
   border-radius: 10px !important;
   color: #F2EFE9 !important;
   background: transparent !important;
-  transition: border-color 0.15s ease, background 0.15s ease !important;
 }
-
 .btn.filled {
-  background: #C4A574 !important;
-  border-color: #C4A574 !important;
+  background: #E8B94D !important;
+  border-color: #E8B94D !important;
   color: #1A1210 !important;
 }
-
-.btn.filled:active {
-  transform: scale(0.97);
-}
+.btn.filled:active { transform: scale(0.97); }
 
 .icon-btn {
   background: rgba(255, 255, 255, 0.03) !important;
@@ -247,118 +193,80 @@ select:focus,
   border-radius: 10px !important;
   color: #9A9690 !important;
   min-height: 36px !important;
-  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease !important;
 }
-
-.icon-btn:hover,
-.icon-btn:active {
-  border-color: #C4A574 !important;
+.icon-btn:hover, .icon-btn:active {
+  border-color: #E8B94D !important;
   color: #F2EFE9 !important;
-  background: rgba(196, 165, 116, 0.14) !important;
+  background: rgba(232, 185, 77, 0.16) !important;
 }
-
 .icon-btn.primary {
-  color: #C4A574 !important;
-  border-color: #C4A574 !important;
+  color: #E8B94D !important;
+  border-color: #E8B94D !important;
 }
 
-/* ---- Tags & pills ---- */
 .series-tag {
-  background: #C4A574 !important;
+  background: #E8B94D !important;
   color: #1A1210 !important;
 }
-
 .genre-tag {
-  color: #C4A574 !important;
-  background: rgba(196, 165, 116, 0.14) !important;
-  border: 1px solid rgba(196, 165, 116, 0.25) !important;
+  color: #E8B94D !important;
+  background: rgba(232, 185, 77, 0.16) !important;
+  border: 1px solid rgba(232, 185, 77, 0.25) !important;
 }
+.pill.stream { border-color: #E8B94D !important; }
 
-.pill.stream {
-  border-color: #C4A574 !important;
-}
-
-/* ---- Notifications ---- */
 .notif-count {
-  background: #C4A574 !important;
+  background: #E8B94D !important;
   color: #1A1210 !important;
 }
-
 .notif-dropdown {
   background: #1B1D22 !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
   border-radius: 14px !important;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45) !important;
 }
+.notif-clear-all { color: #E8B94D !important; }
 
-.notif-item:hover,
-.notif-item:active {
-  background: rgba(196, 165, 116, 0.12) !important;
-}
-
-.notif-clear-all {
-  color: #C4A574 !important;
-}
-
-/* ---- User bar ---- */
 .logout-btn {
   color: #9A9690 !important;
   border-color: rgba(255, 255, 255, 0.1) !important;
   border-radius: 10px !important;
 }
 
-/* ---- Suggest panel ---- */
 .suggest-panel {
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
   background: #1B1D22 !important;
   border-radius: 16px !important;
 }
-
-.suggest-title {
-  color: #F2EFE9 !important;
-}
-
+.suggest-title { color: #F2EFE9 !important; }
 .suggest-card {
   border: 1px solid rgba(255, 255, 255, 0.06) !important;
   background: rgba(16, 17, 20, 0.6) !important;
   border-radius: 12px !important;
 }
 
-/* ---- Empty & status ---- */
 .empty-state {
   color: #9A9690 !important;
   padding: 56px 24px !important;
   font-size: 14px !important;
   line-height: 1.7 !important;
 }
-
-.status-line {
-  color: #9A9690 !important;
-}
-
+.status-line { color: #9A9690 !important; }
 .spinner {
   border-color: rgba(255, 255, 255, 0.1) !important;
-  border-top-color: #C4A574 !important;
+  border-top-color: #E8B94D !important;
 }
 
-/* ---- Modal / details ---- */
 .modal-backdrop {
   background: rgba(10, 11, 14, 0.72) !important;
   backdrop-filter: blur(10px) !important;
   -webkit-backdrop-filter: blur(10px) !important;
 }
-
 .modal {
   background: #1B1D22 !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
   border-radius: 20px 20px 0 0 !important;
-  box-shadow: 0 -8px 40px rgba(0, 0, 0, 0.5) !important;
 }
-
-.modal-title {
-  color: #F2EFE9 !important;
-}
-
+.modal-title { color: #F2EFE9 !important; }
 .modal-close {
   color: #9A9690 !important;
   background: rgba(255, 255, 255, 0.06) !important;
@@ -367,48 +275,31 @@ select:focus,
   height: 32px !important;
 }
 
-/* ---- Settings panels ---- */
-.api-key-panel,
-.banner {
+.api-key-panel, .banner {
   background: #1B1D22 !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
   border-radius: 12px !important;
 }
+.settings-toggle { color: #E8B94D !important; }
+.api-key-hint a { color: #E8B94D !important; }
+.footer-credit { color: #6F6C66 !important; margin-top: 36px !important; }
 
-.settings-toggle {
-  color: #C4A574 !important;
-}
-
-.api-key-hint a {
-  color: #C4A574 !important;
-}
-
-/* ---- Footer ---- */
-.footer-credit {
-  color: #6F6C66 !important;
-  margin-top: 36px !important;
-}
-
-/* ---- Choice list ---- */
 .choice-item {
   background: #1B1D22 !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
   border-radius: 12px !important;
 }
-
 .choice-item:active {
-  background: rgba(196, 165, 116, 0.14) !important;
-  border-color: #C4A574 !important;
+  background: rgba(232, 185, 77, 0.16) !important;
+  border-color: #E8B94D !important;
 }
 
-/* ---- Update banner ---- */
 .update-banner {
-  background: rgba(196, 165, 116, 0.14) !important;
-  border: 1px solid rgba(196, 165, 116, 0.35) !important;
+  background: rgba(232, 185, 77, 0.16) !important;
+  border: 1px solid rgba(232, 185, 77, 0.40) !important;
   border-radius: 10px !important;
 }
 
-/* ---- Safe area (iPhone) ---- */
 @supports (padding: max(0px)) {
   #marquee-app {
     padding-top: max(28px, calc(env(safe-area-inset-top) + 8px)) !important;
@@ -418,25 +309,35 @@ select:focus,
   }
 }
 
-/* ---- Reduced motion ---- */
 @media (prefers-reduced-motion: reduce) {
-  .bulbs span,
-  .spinner,
-  #auth-overlay::before,
-  .find-btn,
-  .btn,
-  .icon-btn,
-  .filter-btn,
-  .tab-btn {
+  .bulbs span, .spinner, #auth-overlay::before, .find-btn, .btn, .icon-btn, .filter-btn, .tab-btn {
     animation: none !important;
     transition: none !important;
   }
 }
 
-/* ---- Touch feedback ---- */
-.find-btn:active,
-.btn.filled:active,
-.filter-btn.active:active,
-.google-btn:active {
+.find-btn:active, .btn.filled:active, .filter-btn.active:active, .google-btn:active {
   transform: scale(0.97);
 }
+
+/* ---- Episode tracker (series details modal) ---- */
+.ep-tracker { margin-top: 14px; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 12px; }
+.ep-tracker-title { font-size: 13px; font-weight: 600; color: #F2EFE9; margin: 0 0 10px; }
+.ep-season { border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 8px; overflow: hidden; background: rgba(16,17,20,0.45); }
+.ep-season-head { display: flex; align-items: center; gap: 8px; width: 100%; padding: 12px; background: transparent; border: none; color: #F2EFE9; font-family: inherit; font-size: 13px; font-weight: 600; text-align: left; cursor: pointer; }
+.ep-season-head:active { background: rgba(232, 185, 77, 0.10); }
+.ep-season-meta { margin-left: auto; font-size: 11px; font-weight: 500; color: #9A9690; }
+.ep-season-caret { color: #9A9690; font-size: 12px; width: 14px; }
+.ep-season-body { padding: 0 8px 10px; border-top: 1px solid rgba(255,255,255,0.06); }
+.ep-row { display: flex; align-items: flex-start; gap: 10px; width: 100%; padding: 10px 8px; background: transparent; border: none; border-radius: 8px; color: #F2EFE9; font-family: inherit; font-size: 13px; text-align: left; cursor: pointer; }
+.ep-row:active { background: rgba(232, 185, 77, 0.10); }
+.ep-check { flex-shrink: 0; width: 22px; height: 22px; border-radius: 6px; border: 1.5px solid rgba(255,255,255,0.22); display: flex; align-items: center; justify-content: center; margin-top: 1px; font-size: 13px; color: transparent; }
+.ep-row.watched .ep-check { background: #E8B94D; border-color: #E8B94D; color: #1A1210; font-weight: 700; }
+.ep-row.watched .ep-name { color: #9A9690; text-decoration: line-through; text-decoration-color: rgba(154,150,144,0.5); }
+.ep-name { flex: 1; min-width: 0; line-height: 1.35; }
+.ep-num { color: #E8B94D; font-weight: 600; margin-right: 4px; }
+.ep-air { display: block; font-size: 11px; color: #9A9690; margin-top: 2px; }
+.ep-season-actions { display: flex; gap: 6px; padding: 4px 8px 8px; }
+.ep-season-actions .icon-btn { font-size: 11px; min-height: 30px; padding: 0 10px; }
+.ep-loading { padding: 12px; font-size: 12px; color: #9A9690; text-align: center; }
+.ep-progress-line { font-size: 12px; color: #9A9690; margin: 0 0 10px; }
