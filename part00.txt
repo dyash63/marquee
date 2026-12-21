@@ -70,4 +70,4 @@
   .suggestion-title { font-size: 14px; }
   .suggestion-genre { font-size: 10px; color: var(--gold); letter-spacing: 0.3px; text-transform: uppercase; }
   .suggestion-loading { padding: 10px 14px; font-size: 13px; color: var(--text-muted); }
-  .genre-tag { display: inline-block; font-size: 10px; font-weight: 600; letter-spacing: 0.2px; color: var(--gold); background: rgba(232, 185, 77, 0.12); border: 1px solid var(--gold-dim); border-radius: 20px; padding: 1px 8px; margin: 0 4px 4px 0; }
+  .genre-tag { di
