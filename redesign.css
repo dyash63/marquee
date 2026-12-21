@@ -1,6 +1,5 @@
 /* =========================================================
    Marquee — iPhone-first redesign overrides
-   Progressive enhancement over the existing app
    ========================================================= */
 
 :root {
@@ -30,16 +29,10 @@ html, body, #marquee-app, #auth-boot {
   background: #101114 !important;
   color: var(--text) !important;
 }
-
 #marquee-app { background: #101114 !important; }
-
 .bulbs { display: none !important; }
 
-.mq-header {
-  margin-bottom: 20px !important;
-  padding-top: 12px !important;
-}
-
+.mq-header { margin-bottom: 20px !important; padding-top: 12px !important; }
 .mq-logo {
   color: #F5F2EC !important;
   font-size: 32px !important;
@@ -48,21 +41,13 @@ html, body, #marquee-app, #auth-boot {
   text-shadow: none !important;
   filter: none !important;
   -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
   text-rendering: geometricPrecision;
   transform: translateZ(0);
 }
-
-.mq-tagline {
-  color: #9A9690 !important;
-  font-size: 13px !important;
-  margin-top: 8px !important;
-  letter-spacing: 0.2px !important;
-}
+.mq-tagline { color: #9A9690 !important; font-size: 13px !important; margin-top: 8px !important; }
 
 #auth-overlay { background: #101114 !important; }
 #auth-overlay::before { display: none !important; }
-
 .welcome-card {
   background: #1B1D22 !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
@@ -70,22 +55,13 @@ html, body, #marquee-app, #auth-boot {
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45) !important;
   padding: 32px 24px !important;
 }
-
 .welcome-card .mq-logo {
   color: #F2EFE9 !important;
   font-size: 36px !important;
   letter-spacing: 6px !important;
   text-shadow: none !important;
-  filter: none !important;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-rendering: geometricPrecision;
 }
-
-.welcome-card .vistora-line,
-.welcome-card .supporting,
-.welcome-card .purpose { color: #9A9690 !important; }
-
+.welcome-card .vistora-line, .welcome-card .supporting, .welcome-card .purpose { color: #9A9690 !important; }
 .google-btn {
   background: #F2EFE9 !important;
   color: #1A1210 !important;
@@ -93,9 +69,7 @@ html, body, #marquee-app, #auth-boot {
   border-radius: 12px !important;
   font-weight: 600 !important;
   min-height: 48px !important;
-  box-shadow: none !important;
 }
-.google-btn:active { transform: scale(0.98); }
 
 #movie-input, #list-search, #region-select, .region-custom, #api-key-input, #omdb-key-input {
   background: #1B1D22 !important;
@@ -103,13 +77,11 @@ html, body, #marquee-app, #auth-boot {
   border-radius: 12px !important;
   color: #F2EFE9 !important;
 }
-
 #movie-input:focus, #list-search:focus, select:focus, .region-custom:focus, #api-key-input:focus {
   outline: none !important;
   border-color: #E8B94D !important;
   box-shadow: 0 0 0 3px rgba(232, 185, 77, 0.20) !important;
 }
-
 .find-btn {
   background: #E8B94D !important;
   border: none !important;
@@ -117,26 +89,12 @@ html, body, #marquee-app, #auth-boot {
   color: #1A1210 !important;
   font-weight: 600 !important;
   min-height: 46px !important;
-  transition: transform 0.12s ease, opacity 0.12s ease !important;
 }
 .find-btn:active { transform: scale(0.97); }
 
-.tabs {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
-  margin-top: 20px !important;
-}
-.tab-btn {
-  color: #9A9690 !important;
-  font-size: 13px !important;
-  font-weight: 500 !important;
-  padding: 14px 4px !important;
-  transition: color 0.15s ease !important;
-}
-.tab-btn.active {
-  color: #E8B94D !important;
-  border-bottom-color: #E8B94D !important;
-  font-weight: 600 !important;
-}
+.tabs { border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important; margin-top: 20px !important; }
+.tab-btn { color: #9A9690 !important; font-size: 13px !important; font-weight: 500 !important; padding: 14px 4px !important; }
+.tab-btn.active { color: #E8B94D !important; border-bottom-color: #E8B94D !important; font-weight: 600 !important; }
 
 .filter-btn {
   background: transparent !important;
@@ -145,13 +103,8 @@ html, body, #marquee-app, #auth-boot {
   border-radius: 999px !important;
   padding: 7px 14px !important;
   font-size: 12px !important;
-  transition: all 0.15s ease !important;
 }
-.filter-btn.active {
-  background: #E8B94D !important;
-  border-color: #E8B94D !important;
-  color: #1A1210 !important;
-}
+.filter-btn.active { background: #E8B94D !important; border-color: #E8B94D !important; color: #1A1210 !important; }
 
 .ticket {
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
@@ -167,11 +120,7 @@ html, body, #marquee-app, #auth-boot {
 .ticket .t-title { color: #F2EFE9 !important; }
 .ticket .t-poster { border-radius: 10px !important; }
 
-.result-card {
-  border: 1px solid rgba(255, 255, 255, 0.08) !important;
-  background: #1B1D22 !important;
-  border-radius: 14px !important;
-}
+.result-card { border: 1px solid rgba(255, 255, 255, 0.08) !important; background: #1B1D22 !important; border-radius: 14px !important; }
 .result-title { color: #F2EFE9 !important; }
 
 .btn {
@@ -180,12 +129,7 @@ html, body, #marquee-app, #auth-boot {
   color: #F2EFE9 !important;
   background: transparent !important;
 }
-.btn.filled {
-  background: #E8B94D !important;
-  border-color: #E8B94D !important;
-  color: #1A1210 !important;
-}
-.btn.filled:active { transform: scale(0.97); }
+.btn.filled { background: #E8B94D !important; border-color: #E8B94D !important; color: #1A1210 !important; }
 
 .icon-btn {
   background: rgba(255, 255, 255, 0.03) !important;
@@ -199,15 +143,9 @@ html, body, #marquee-app, #auth-boot {
   color: #F2EFE9 !important;
   background: rgba(232, 185, 77, 0.16) !important;
 }
-.icon-btn.primary {
-  color: #E8B94D !important;
-  border-color: #E8B94D !important;
-}
+.icon-btn.primary { color: #E8B94D !important; border-color: #E8B94D !important; }
 
-.series-tag {
-  background: #E8B94D !important;
-  color: #1A1210 !important;
-}
+.series-tag { background: #E8B94D !important; color: #1A1210 !important; }
 .genre-tag {
   color: #E8B94D !important;
   background: rgba(232, 185, 77, 0.16) !important;
@@ -215,10 +153,7 @@ html, body, #marquee-app, #auth-boot {
 }
 .pill.stream { border-color: #E8B94D !important; }
 
-.notif-count {
-  background: #E8B94D !important;
-  color: #1A1210 !important;
-}
+.notif-count { background: #E8B94D !important; color: #1A1210 !important; }
 .notif-dropdown {
   background: #1B1D22 !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
@@ -226,12 +161,7 @@ html, body, #marquee-app, #auth-boot {
 }
 .notif-clear-all { color: #E8B94D !important; }
 
-.logout-btn {
-  color: #9A9690 !important;
-  border-color: rgba(255, 255, 255, 0.1) !important;
-  border-radius: 10px !important;
-}
-
+.logout-btn { color: #9A9690 !important; border-radius: 10px !important; }
 .suggest-panel {
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
   background: #1B1D22 !important;
@@ -244,17 +174,9 @@ html, body, #marquee-app, #auth-boot {
   border-radius: 12px !important;
 }
 
-.empty-state {
-  color: #9A9690 !important;
-  padding: 56px 24px !important;
-  font-size: 14px !important;
-  line-height: 1.7 !important;
-}
+.empty-state { color: #9A9690 !important; padding: 56px 24px !important; font-size: 14px !important; }
 .status-line { color: #9A9690 !important; }
-.spinner {
-  border-color: rgba(255, 255, 255, 0.1) !important;
-  border-top-color: #E8B94D !important;
-}
+.spinner { border-color: rgba(255, 255, 255, 0.1) !important; border-top-color: #E8B94D !important; }
 
 .modal-backdrop {
   background: rgba(10, 11, 14, 0.72) !important;
@@ -293,7 +215,6 @@ html, body, #marquee-app, #auth-boot {
   background: rgba(232, 185, 77, 0.16) !important;
   border-color: #E8B94D !important;
 }
-
 .update-banner {
   background: rgba(232, 185, 77, 0.16) !important;
   border: 1px solid rgba(232, 185, 77, 0.40) !important;
@@ -309,18 +230,11 @@ html, body, #marquee-app, #auth-boot {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .bulbs span, .spinner, #auth-overlay::before, .find-btn, .btn, .icon-btn, .filter-btn, .tab-btn {
-    animation: none !important;
-    transition: none !important;
-  }
-}
-
 .find-btn:active, .btn.filled:active, .filter-btn.active:active, .google-btn:active {
   transform: scale(0.97);
 }
 
-/* ---- Episode tracker (series details modal) ---- */
+/* ---- Episode tracker ---- */
 .ep-tracker { margin-top: 14px; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 12px; }
 .ep-tracker-title { font-size: 13px; font-weight: 600; color: #F2EFE9; margin: 0 0 10px; }
 .ep-season { border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 8px; overflow: hidden; background: rgba(16,17,20,0.45); }
@@ -340,4 +254,41 @@ html, body, #marquee-app, #auth-boot {
 .ep-season-actions { display: flex; gap: 6px; padding: 4px 8px 8px; }
 .ep-season-actions .icon-btn { font-size: 11px; min-height: 30px; padding: 0 10px; }
 .ep-loading { padding: 12px; font-size: 12px; color: #9A9690; text-align: center; }
-.ep-progress-line { font-size: 12px; color: #9A9690; margin: 0 0 10px; }
+.ep-progress-line { font-size: 12px; color: #9A9690; margin: 0 0 12px; }
+
+/* ---- Series overall progress bar ---- */
+.ep-progress-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0 8px;
+}
+.ep-progress-track {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  min-width: 0;
+}
+.ep-progress-track-lg {
+  height: 8px;
+  margin-bottom: 6px;
+  display: block;
+  width: 100%;
+}
+.ep-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #E8B94D, #F0C65C);
+  transition: width 0.25s ease;
+  min-width: 0;
+}
+.ep-progress-label {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 600;
+  color: #E8B94D;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
