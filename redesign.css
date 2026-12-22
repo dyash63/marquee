@@ -292,3 +292,114 @@ html, body, #marquee-app, #auth-boot {
   letter-spacing: 0.2px;
   white-space: nowrap;
 }
+
+/* ---- List tools: sort + filters ---- */
+.list-tools-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+.list-tool {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.list-tool-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #9A9690;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  flex-shrink: 0;
+}
+.list-tool select {
+  appearance: none;
+  -webkit-appearance: none;
+  background: #1B1D22;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  color: #F2EFE9;
+  font-family: inherit;
+  font-size: 13px;
+  padding: 8px 28px 8px 12px;
+  min-height: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%239A9690' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  cursor: pointer;
+}
+.list-tool select:focus {
+  outline: none;
+  border-color: #E8B94D;
+  box-shadow: 0 0 0 3px rgba(232, 185, 77, 0.18);
+}
+
+/* ---- Personal rating stars ---- */
+.personal-stars {
+  display: inline-flex;
+  gap: 2px;
+  margin: 4px 0 6px;
+  line-height: 1;
+}
+.personal-stars .star,
+.personal-stars .star-btn {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.18);
+  background: none;
+  border: none;
+  padding: 0 1px;
+  cursor: default;
+  line-height: 1;
+  font-family: inherit;
+}
+.personal-stars .star.on,
+.personal-stars .star-btn.on {
+  color: #E8B94D;
+}
+.personal-stars.interactive .star-btn {
+  cursor: pointer;
+  font-size: 22px;
+  padding: 4px 3px;
+}
+.personal-stars.interactive .star-btn:active {
+  transform: scale(1.15);
+}
+
+/* ---- Notes + rating panel in modal ---- */
+.notes-rating-panel {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.notes-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #9A9690;
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+.notes-input {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 72px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(16, 17, 20, 0.55);
+  color: #F2EFE9;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.45;
+  resize: vertical;
+}
+.notes-input:focus {
+  outline: none;
+  border-color: #E8B94D;
+  box-shadow: 0 0 0 3px rgba(232, 185, 77, 0.18);
+}
+.notes-input::placeholder {
+  color: #6F6C66;
+}
