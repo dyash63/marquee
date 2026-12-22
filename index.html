@@ -17,7 +17,6 @@
     var boot = document.getElementById('boot');
     var n = 34;
     try {
-      // Load patches first (episode tracking, then features, then UI fixes)
       await new Promise(function (resolve) {
         var s = document.createElement('script');
         s.src = 'episode-patch.js?t=' + Date.now();
@@ -35,6 +34,13 @@
       await new Promise(function (resolve) {
         var s = document.createElement('script');
         s.src = 'ui-fix-patch.js?t=' + Date.now();
+        s.onload = function () { resolve(); };
+        s.onerror = function () { resolve(); };
+        document.head.appendChild(s);
+      });
+      await new Promise(function (resolve) {
+        var s = document.createElement('script');
+        s.src = 'suggest-sheet-patch.js?t=' + Date.now();
         s.onload = function () { resolve(); };
         s.onerror = function () { resolve(); };
         document.head.appendChild(s);
@@ -60,6 +66,9 @@
       }
       if (typeof window.MarqueeUiFixPatch === 'function') {
         html = window.MarqueeUiFixPatch(html);
+      }
+      if (typeof window.MarqueeSuggestSheetPatch === 'function') {
+        html = window.MarqueeSuggestSheetPatch(html);
       }
 
       var link = '<link rel="stylesheet" href="redesign.css?t=' + Date.now() + '" />';
