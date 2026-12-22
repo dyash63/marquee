@@ -71,7 +71,8 @@
         html = window.MarqueeSuggestSheetPatch(html);
       }
 
-      var link = '<link rel="stylesheet" href="redesign.css?t=' + Date.now() + '" />';
+      var link = '<link rel="stylesheet" href="redesign.css?t=' + Date.now() + '" />'
+        + '<link rel="stylesheet" href="redesign-sheet.css?t=' + Date.now() + '" />';
       html = html.replace('</head>', link + '\n</head>');
 
       document.open();
