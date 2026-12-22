@@ -403,3 +403,16 @@ html, body, #marquee-app, #auth-boot {
 .notes-input::placeholder {
   color: #6F6C66;
 }
+
+/* ---- Cleaner card actions ---- */
+.ticket .t-actions {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 6px !important;
+  margin-top: 8px !important;
+}
+.ticket .t-actions .icon-btn {
+  min-height: 34px !important;
+  padding: 0 12px !important;
+  font-size: 12px !important;
+}
