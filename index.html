@@ -45,6 +45,13 @@
         s.onerror = function () { resolve(); };
         document.head.appendChild(s);
       });
+      await new Promise(function (resolve) {
+        var s = document.createElement('script');
+        s.src = 'search-already-patch.js?t=' + Date.now();
+        s.onload = function () { resolve(); };
+        s.onerror = function () { resolve(); };
+        document.head.appendChild(s);
+      });
 
       var parts = await Promise.all(
         Array.from({ length: n }, function (_, i) {
@@ -69,6 +76,9 @@
       }
       if (typeof window.MarqueeSuggestSheetPatch === 'function') {
         html = window.MarqueeSuggestSheetPatch(html);
+      }
+      if (typeof window.MarqueeSearchAlreadyPatch === 'function') {
+        html = window.MarqueeSearchAlreadyPatch(html);
       }
 
       var link = '<link rel="stylesheet" href="redesign.css?t=' + Date.now() + '" />'

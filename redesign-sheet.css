@@ -128,3 +128,41 @@ body.suggest-sheet-open {
 @media (hover: none), (pointer: coarse) {
   #search-hint { display: none !important; }
 }
+
+/* Already added on search results */
+.already-added-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: #E8B94D;
+  background: rgba(232, 185, 77, 0.14);
+  border: 1px solid rgba(232, 185, 77, 0.35);
+  border-radius: 999px;
+  padding: 8px 14px;
+  min-height: 36px;
+}
+.already-added-fav {
+  font-size: 12px;
+  color: #E8B94D;
+  margin-left: 4px;
+}
+.in-list-tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  color: #1A1210;
+  background: #E8B94D;
+  border-radius: 4px;
+  padding: 2px 6px;
+  margin-left: 4px;
+  vertical-align: middle;
+}
+.result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
